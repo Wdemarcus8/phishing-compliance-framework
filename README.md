@@ -67,7 +67,7 @@ The single highest-leverage control is **phishing-resistant MFA combined with ou
 
 ## Diagram: Incident Response Mapped to Compliance Timelines
 
-![Phishing incident response flowchart showing the path from email delivery through employee reporting or compromise, security response, scope assessment, and four parallel regulatory notification clocks](assets/incident-response-diagram.svg)
+(assets/incident-response-diagram.svg)
 
 The key insight this diagram is built to convey: once cardholder or consumer data is potentially in scope, an institution isn't managing **one** deadline — it's managing several parallel ones (PCI DSS, state law, GLBA/FFIEC, and potentially SEC), each with different triggers, owners, and evidence requirements. Treating these as sequential rather than parallel is a common and costly planning mistake.
 
@@ -81,21 +81,6 @@ If implemented, this framework would be evaluated against:
 - **Time to regulatory notification** — measured against each framework's specific deadline
 - **Audit findings** — reduction in repeat findings related to authentication and incident response documentation
 
-## Repository Structure
-
-```
-├── README.md                          # This case study
-├── assets/
-│   └── incident-response-diagram.svg  # Compliance timeline flowchart
-└── docs/
-    └── framework-details.md           # (optional) expanded write-up per control layer
-```
-
-**Suggested branch structure** for documenting iteration (useful if you want the commit history itself to show process):
-- `main` — final, polished case study
-- `research` — initial problem scoping and framework notes
-- `diagram-design` — diagram iterations
-- `framework-v1`, `framework-v2` — if the control recommendations evolved through review
 
 ## Disclosure
 
