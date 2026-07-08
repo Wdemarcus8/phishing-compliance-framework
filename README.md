@@ -3,7 +3,7 @@
 
 ## Overview
 
-Phishing and social engineering remain the leading cyber threat vector in financial services, largely because they target people rather than infrastructure — and finance institutions hold both direct access to money and some of the strictest regulatory obligations of any industry. This project walks through the process of identifying that challenge, researching it, and designing a prevention framework that works within (not around) compliance requirements like PCI DSS, GLBA, and FFIEC guidance.
+Phishing and social engineering remain the leading cyber threat vector in financial services, largely because they target people rather than infrastructure — and finance institutions hold both direct access to money and some of the strictest regulatory obligations of any industry. This project walks through the process of identifying that challenge, researching it, and designing a prevention framework that works within (not around) compliance requirements like PCI DSS, GLBA, and FFIEC guidance. After leading an anti-phishing initiative at BlueCross BlueShield that cut incidents by 18%, I wanted to dig deeper into how compliance requirements shape what controls are actually viable — this case study is that deep dive.
 
 This repo documents the full process: problem identification, research, framework design, and a visual artifact mapping incident response to overlapping regulatory notification clocks.
 
