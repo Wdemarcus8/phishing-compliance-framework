@@ -67,7 +67,7 @@ The single highest-leverage control is **phishing-resistant MFA combined with ou
 
 ## Diagram: Incident Response Mapped to Compliance Timelines
 
-(incident-response-diagram.svg)
+![diagram](incident-response-diagram.svg)
 
 The key insight this diagram is built to convey: once cardholder or consumer data is potentially in scope, an institution isn't managing **one** deadline — it's managing several parallel ones (PCI DSS, state law, GLBA/FFIEC, and potentially SEC), each with different triggers, owners, and evidence requirements. Treating these as sequential rather than parallel is a common and costly planning mistake.
 
